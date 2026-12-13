@@ -1,0 +1,18 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+The binary is downloaded at install time from the official GitHub release:
+  https://github.com/warpdl/warpdl/releases/tag/v1.5.4
+
+Asset: warpdl_1.5.4_windows_amd64.zip
+SHA256: 5b3a0e8dacbbf1f27027f89b2ea98eb90c5c5f72cabb57fdbb4bc7a8077b9780
+
+Asset: warpdl_1.5.4_windows_arm64.zip
+SHA256: a729a6ef86837322ea98b0c69ff5b0488334c0549c120f782fc58a7cde92c5e9
+
+You can compare it with the official checksums file:
+  https://github.com/warpdl/warpdl/releases/download/v1.5.4/checksums.txt
+
+Or check it yourself in PowerShell:
+  Get-FileHash .\warpdl_1.5.4_windows_amd64.zip -Algorithm SHA256

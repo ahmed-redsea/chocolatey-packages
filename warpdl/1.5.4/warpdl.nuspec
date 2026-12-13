@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>warpdl</id>
+    <version>1.5.4</version>
+    <packageSourceUrl>https://github.com/ahmed-redsea/chocolatey-packages/tree/main/warpdl</packageSourceUrl>
+    <owners>someone1414</owners>
+    <title>WarpDL</title>
+    <authors>WarpDL</authors>
+    <copyright>Copyright (c) 2023-2026 WarpDL</copyright>
+    <projectUrl>https://github.com/warpdl/warpdl</projectUrl>
+    <iconUrl>https://cdn.jsdelivr.net/gh/warpdl/warpdl@v1.5.4/docs/public/logo.png</iconUrl>
+    <licenseUrl>https://github.com/warpdl/warpdl/blob/main/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <bugTrackerUrl>https://github.com/warpdl/warpdl/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/warpdl/warpdl/releases/tag/v1.5.4</releaseNotes>
+    <tags>warpdl download-manager downloader download accelerator cli</tags>
+    <summary>A powerful and versatile cross-platform download manager.</summary>
+    <description>WarpDL (Warp) is a powerful and versatile cross-platform command-line download manager. It splits downloads into parallel segments to accelerate them, and manages them through a background daemon so downloads can be listed, paused and resumed.
+
+Usage: run `warpdl help` for the list of commands, or `warpdl help &lt;command&gt;` for details on a command.
+
+Note: WarpDL runs a background daemon that starts automatically when needed. This package stops it (`warpdl stop-daemon`) before upgrading or uninstalling.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
