@@ -1,0 +1,15 @@
+VERIFICATION
+Verification is intended to assist the Chocolatey moderators and community
+in verifying that this package's contents are trustworthy.
+
+The binary is downloaded at install time from the official GitHub release:
+  https://github.com/guumaster/hostctl/releases/tag/v0.10.1
+
+Asset: hostctl_0.10.1_windows_64-bit.zip
+SHA256: 1a0e7b9725d3a516d001b01933a488fc34e2c6f04b673dffb06b51cb596b1d92
+
+You can compare it with the official checksums file:
+  https://github.com/guumaster/hostctl/releases/download/v0.10.1/hostctl_0.10.1_checksums.txt
+
+Or check it yourself in PowerShell:
+  Get-FileHash .\hostctl_0.10.1_windows_64-bit.zip -Algorithm SHA256

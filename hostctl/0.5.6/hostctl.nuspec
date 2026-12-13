@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>hostctl</id>
+    <version>0.5.6</version>
+    <packageSourceUrl>https://github.com/ahmed-redsea/chocolatey-packages/tree/main/hostctl</packageSourceUrl>
+    <owners>someone1414</owners>
+    <title>hostctl</title>
+    <authors>guumaster</authors>
+    <projectUrl>https://github.com/guumaster/hostctl</projectUrl>
+    <licenseUrl>https://github.com/guumaster/hostctl/blob/master/LICENSE</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <projectSourceUrl>https://github.com/guumaster/hostctl</projectSourceUrl>
+    <docsUrl>https://guumaster.github.io/hostctl/</docsUrl>
+    <bugTrackerUrl>https://github.com/guumaster/hostctl/issues</bugTrackerUrl>
+    <releaseNotes>https://github.com/guumaster/hostctl/releases/tag/v0.5.6</releaseNotes>
+    <tags>hostctl hosts hosts-file cli devops networking</tags>
+    <summary>Your dev tool to manage /etc/hosts like a pro.</summary>
+    <description>hostctl is a CLI tool to manage your hosts file with ease. Group entries into profiles, enable or disable them, sync from Docker/Docker Compose, and add or remove entries quickly.
+
+Note: editing the hosts file on Windows requires an elevated (Administrator) shell.</description>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
