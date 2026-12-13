@@ -7,6 +7,7 @@
     <owners>someone1414</owners>
     <title>hostctl</title>
     <authors>guumaster</authors>
+    <copyright>Copyright (c) 2020 Gustavo Marin</copyright>
     <projectUrl>https://github.com/guumaster/hostctl</projectUrl>
     <licenseUrl>https://github.com/guumaster/hostctl/blob/master/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
