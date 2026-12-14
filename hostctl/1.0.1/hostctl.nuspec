@@ -11,7 +11,6 @@
     <projectUrl>https://github.com/guumaster/hostctl</projectUrl>
     <licenseUrl>https://github.com/guumaster/hostctl/blob/master/LICENSE</licenseUrl>
     <requireLicenseAcceptance>false</requireLicenseAcceptance>
-    <projectSourceUrl>https://github.com/guumaster/hostctl</projectSourceUrl>
     <docsUrl>https://guumaster.github.io/hostctl/</docsUrl>
     <bugTrackerUrl>https://github.com/guumaster/hostctl/issues</bugTrackerUrl>
     <releaseNotes>https://github.com/guumaster/hostctl/releases/tag/v1.0.1</releaseNotes>
